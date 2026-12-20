@@ -33,3 +33,7 @@ python scripts/render_harness_matrix.py examples/example_harness_matrix.json exa
 ```
 
 The matrix is diagnostic-only: symptoms, system sites, evidence, likely causes/problems, differentials, missing evidence, severity, and confidence. It does not prescribe fixes or implementation plans.
+
+## License
+
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms.
